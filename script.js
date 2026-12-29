@@ -81,7 +81,7 @@ function fireRequests() {
           line.textContent = `요청 #${i} → 성공 (버전 ${currentVersion}로 커밋)`;
         } else {
           line.classList.add('log-fail');
-          line.textContent = `요청 #${i} → 실패 (버전 충돌 감지, 재시도 필요)`;
+          line.textContent = `요청 #${i} → 실패 (버전 충돌, 409 응답)`;
         }
       } else {
         // Lock 미적용: 모두 성공(정합성 붕괴)
