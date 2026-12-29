@@ -466,6 +466,11 @@ code {
   font-size: 0.9em;
 }
 
+.shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 8px 0 20px; }
+.shot-grid figure { margin: 0; }
+.shot-grid img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; }
+.shot-grid figcaption { margin-top: 6px; font-size: 13px; color: var(--text-secondary); }
+
 .stat-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
 .stat-box {
   flex: 1;
